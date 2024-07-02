@@ -69,6 +69,39 @@ const posts: Array<EntryType> = [
             },
         ]
     },
+    {
+        date: 'July 1st',
+        day: 3,
+        location: 'Lund, SE - Käringön, SE',
+        content: [
+            {
+                type: 'p',
+                text: 'We rented a car and drove up the coast of Sweden today, making our way to the ferry to the island of Käringön. It was a beautiful sunny day and there were stunning views from the boat.'
+            },
+            {
+                type: 'img',
+                alt: 'Red buildings along the water including Hotell Käringön.',
+                source: 'arrive-karingon',
+                caption: 'Arriving on the ferry',
+            },
+            {
+                type: 'p',
+                text: 'The island was really picturesque, with a bunch of houses clustered around the ferry terminal, but most of the island just rocky with wildflowers and lichen. After walking to our AirBnb, we explored the back of the island before having a lovely seafood dinner on the water.'
+            },
+            {
+                type: 'img',
+                alt: 'Pink flowers in the foreground in front of rocks and a bathhouse.',
+                source: 'karingon-flowers',
+                caption: ''
+            },
+            {
+                type: 'img',
+                alt: 'White buildings with orange roofs on the coast of an island.',
+                source: 'karingon-house',
+                caption: ''
+            },
+        ]
+    },
 ]
 
 export default posts

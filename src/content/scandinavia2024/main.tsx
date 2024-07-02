@@ -15,14 +15,14 @@ const Main = () => (
           </Link>
         </Box>
       </Grid>
-      {/* <Grid item xs={12} sm={4}>
+      <Grid item xs={12} sm={4}>
         <Typography variant="h5">Sweden</Typography>
         <Box display="flex" flexDirection="column">
           <Link to="day-3" component={RouterLink} underline="hover">
             July 1st - Day 3
           </Link>
         </Box>
-      </Grid> */}
+      </Grid>
       {/* <Grid item xs={12} sm={4}>
         <Typography variant="h5">Norway</Typography>
         <Box display="flex" flexDirection="column">
