@@ -21,6 +21,12 @@ const Main = () => (
           <Link to="day-3" component={RouterLink} underline="hover">
             July 1st - Day 3
           </Link>
+          <Link to="day-4" component={RouterLink} underline="hover">
+            July 2nd - Day 4
+          </Link>
+          <Link to="day-5" component={RouterLink} underline="hover">
+            July 3rd - Day 5
+          </Link>
         </Box>
       </Grid>
       {/* <Grid item xs={12} sm={4}>
