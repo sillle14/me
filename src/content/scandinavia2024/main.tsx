@@ -29,11 +29,41 @@ const Main = () => (
           </Link>
         </Box>
       </Grid>
-      {/* <Grid item xs={12} sm={4}>
+      <Grid item xs={12} sm={4}>
         <Typography variant="h5">Norway</Typography>
         <Box display="flex" flexDirection="column">
+          <Link to="day-6" component={RouterLink} underline="hover">
+            July 4th - Day 6
+          </Link>
+          <Link to="day-7" component={RouterLink} underline="hover">
+            July 5th - Day 7
+          </Link>
+          <Link to="day-8" component={RouterLink} underline="hover">
+            July 6th - Day 8
+          </Link>
+          <Link to="day-9" component={RouterLink} underline="hover">
+            July 7th - Day 9
+          </Link>
+          <Link to="day-10" component={RouterLink} underline="hover">
+            July 8th - Day 10
+          </Link>
+          <Link to="day-11" component={RouterLink} underline="hover">
+            July 9th - Day 11
+          </Link>
+          <Link to="day-12" component={RouterLink} underline="hover">
+            July 10th - Day 12
+          </Link>
+          <Link to="day-13" component={RouterLink} underline="hover">
+            July 11th - Day 13
+          </Link>
+          <Link to="day-14" component={RouterLink} underline="hover">
+            July 12th - Day 14
+          </Link>
+          <Link to="day-15" component={RouterLink} underline="hover">
+            July 13th - Day 15
+          </Link>
         </Box>
-      </Grid> */}
+      </Grid>
     </Grid>
   </>
 );
