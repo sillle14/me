@@ -12,15 +12,23 @@ const Project = ({ title, imgSrc, altText, children }: ProjectProps) => {
 
     return (
         <StyledGrid container spacing={2}>
-            <Grid item xs={12} sm={8}>
+            <Grid
+                size={{
+                    xs: 12,
+                    sm: 8
+                }}>
                 <Typography variant="h4" component="h2">{title}</Typography>
                 {children}
             </Grid>
-            <Grid item xs={12} sm={4}>
+            <Grid
+                size={{
+                    xs: 12,
+                    sm: 4
+                }}>
                 <StyledImage src={imgSrc} alt={altText} />
             </Grid>
         </StyledGrid>
-    )
+    );
 }
 
 export default Project

@@ -1,8 +1,9 @@
 import { Route, Routes } from "react-router";
+import { ReactNode } from "react";
 import Page from "../helpers/page";
 import Entry from "../blog/entry";
 import { Link, Typography } from "@mui/material";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import { EntryType } from "./entryType";
 
 const TripBlog = ({
@@ -12,7 +13,7 @@ const TripBlog = ({
 }: {
   posts: Array<EntryType>;
   title: string;
-  children: JSX.Element;
+  children: ReactNode;
 }) => {
   const postComps = posts.map((post, i) => {
     const previous = i > 0 ? `day-${posts[i - 1].day}` : undefined;
@@ -28,7 +29,12 @@ const TripBlog = ({
 
   return (
     <Page maxWidth="lg">
-      <Link to="" component={RouterLink} underline="hover" color="inherit">
+      <Link
+        to="/road-trip"
+        component={RouterLink}
+        underline="hover"
+        color="inherit"
+      >
         <Typography variant="h3" component="h1">
           {title}
         </Typography>

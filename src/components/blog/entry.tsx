@@ -1,6 +1,6 @@
 import { Box, Link, styled, Typography } from "@mui/material";
 import { EntryType } from "../pages/entryType";
-import { Link as RouterLink } from "react-router-dom";
+import { Link as RouterLink } from "react-router";
 import ScrollToTop from "../scrollToTop";
 
 const StyledImage = styled("img")(({ theme }) => ({
@@ -51,7 +51,13 @@ const Entry = ({
         <StyledImage alt={content.alt} src={source} />
       );
       return (
-        <Box key={i} display="flex" flexDirection="column" alignItems="center">
+        <Box
+          key={i}
+          sx={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center"
+          }}>
           {image}
           <Box sx={{ textAlign: "center", typography: "caption" }}>
             {content.caption}
@@ -71,7 +77,7 @@ const Entry = ({
         underline="hover"
       >
         Previous
-      </Link>
+      </Link>,
     );
   }
   if (previous && next) {
@@ -86,7 +92,7 @@ const Entry = ({
         underline="hover"
       >
         Next
-      </Link>
+      </Link>,
     );
   }
 

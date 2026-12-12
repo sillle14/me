@@ -1,11 +1,11 @@
-import { Routes, Route, HashRouter } from "react-router-dom";
+import { Routes, Route, HashRouter } from "react-router";
 import {
   StyledEngineProvider,
   styled,
   ThemeProvider,
   createTheme,
 } from "@mui/material/styles";
-import green from "@mui/material/colors/green";
+import { green } from "@mui/material/colors";
 
 import Home from "./components/pages/home";
 import NavBar from "./components/navbar";
